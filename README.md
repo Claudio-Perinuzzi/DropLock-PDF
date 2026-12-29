@@ -21,18 +21,18 @@
 </div>
 <br>
 
-## 🔒 Encryption
+## Encryption
 
 The application uses **AES-256 bit encryption**. All encryption happens locally on your machine meaning your files are never uploaded to a server, ensuring total privacy.
 
-## ⭐ Features
+## Features
 
 - Drag and drop PDF files into the app.
 - Displays the name of the dropped file.
 - Encrypts the PDF file using a password provided by the user.
 - Simple and user-friendly interface with error handling.
 
-## 📄 Usage
+## Usage
 
 Once the application is running:
 
@@ -47,19 +47,19 @@ Once the application is running:
     - After entering the password, click the "Encrypt" button to encrypt the PDF.
     - The encrypted file will be saved with a modified name to indicate that it is encrypted.
 
-## ⬇️ Installation
+## Installation
 
-### 🍎 MacOS
+### MacOS
 1. Download the [DMG Installer](https://github.com/Claudio-Perinuzzi/DropLock-PDF/releases/tag/v1.0.0).
 2. Open the `.dmg` file and drag the application to your **Applications** folder.
 
-### 🪟 Windows
+### Windows
 1. Download the [Windows Executable](https://github.com/Claudio-Perinuzzi/DropLock-PDF/releases/tag/v1.0.0).
 2. Double-click the `.exe` file to run the application.
 
 ---
 
-### 🛠️ Build from Source
+### Build from Source
 
 Follow these steps to run the python application directly from the source code:
 
@@ -77,7 +77,7 @@ Follow these steps to run the python application directly from the source code:
     python app.py
     ```
 
-## ⚖️ MIT License
+## MIT License
 
 Distributed under the MIT License. 
 
